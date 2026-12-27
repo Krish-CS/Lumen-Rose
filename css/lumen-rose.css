@@ -1,0 +1,151 @@
+/* Lumen Rose — Complete @font-face Stylesheet (12 Styles) */
+/* Repository: https://github.com/Krish-CS/Lumen-Rose */
+/* Encoding: Unicode (UTF-8) · 199 mapped codepoints · UPM 1000 */
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-Light.woff2') format('woff2'),
+    url('../OTF/LumenRose-Light.otf') format('opentype'),
+    url('../TTF/LumenRose-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-LightItalic.woff2') format('woff2'),
+    url('../OTF/LumenRose-LightItalic.otf') format('opentype'),
+    url('../TTF/LumenRose-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-Regular.woff2') format('woff2'),
+    url('../OTF/LumenRose-Regular.otf') format('opentype'),
+    url('../TTF/LumenRose-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-Italic.woff2') format('woff2'),
+    url('../OTF/LumenRose-Italic.otf') format('opentype'),
+    url('../TTF/LumenRose-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-Medium.woff2') format('woff2'),
+    url('../OTF/LumenRose-Medium.otf') format('opentype'),
+    url('../TTF/LumenRose-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-MediumItalic.woff2') format('woff2'),
+    url('../OTF/LumenRose-MediumItalic.otf') format('opentype'),
+    url('../TTF/LumenRose-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-SemiBold.woff2') format('woff2'),
+    url('../OTF/LumenRose-SemiBold.otf') format('opentype'),
+    url('../TTF/LumenRose-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-SemiBoldItalic.woff2') format('woff2'),
+    url('../OTF/LumenRose-SemiBoldItalic.otf') format('opentype'),
+    url('../TTF/LumenRose-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-Bold.woff2') format('woff2'),
+    url('../OTF/LumenRose-Bold.otf') format('opentype'),
+    url('../TTF/LumenRose-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-BoldItalic.woff2') format('woff2'),
+    url('../OTF/LumenRose-BoldItalic.otf') format('opentype'),
+    url('../TTF/LumenRose-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-Heavy.woff2') format('woff2'),
+    url('../OTF/LumenRose-Heavy.otf') format('opentype'),
+    url('../TTF/LumenRose-Heavy.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+@font-face {
+  font-family: 'Lumen Rose';
+  src:
+    url('../WOFF2/LumenRose-HeavyItalic.woff2') format('woff2'),
+    url('../OTF/LumenRose-HeavyItalic.otf') format('opentype'),
+    url('../TTF/LumenRose-HeavyItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0-00A1, U+00A9, U+00AB, U+00AE, U+00B0-00B1, U+00B7, U+00BB, U+00BF-00FF, U+0152-0153, U+015E-0161, U+0178, U+017D-017E, U+0192, U+02C6, U+02DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+20AC, U+2122, U+2212;
+}
+
+:root {
+  --font-lumen-rose: 'Lumen Rose', sans-serif;
+}
